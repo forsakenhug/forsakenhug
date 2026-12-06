@@ -9,11 +9,15 @@ I build web apps, backend APIs, and small tools for Windows. I like making every
 
 ### [Almir Diniz Consultoria](https://almirdiniz.com.br/)
 
-An online coaching platform with a public site, member area, and admin dashboard. I built meal-plan scheduling so staff can prepare a new plan without replacing the one a member is still following.
+[<img src="./assets/projects/almir-feature.jpg" width="900" alt="Almir Diniz beside a preview of the student dashboard">](https://almirdiniz.com.br/)
+
+An online coaching platform with a public site, a student dashboard, and an admin area. I built meal-plan scheduling so staff can prepare a new plan without replacing the one a student is still following.
 
 ### [Rosty](https://rosty.com.br/)
 
-My project for building modern, responsive websites for businesses and independent professionals.
+[<img src="./assets/projects/rosty-feature.jpg" width="900" alt="Preview of the Rosty web design homepage">](https://rosty.com.br/)
+
+My web design project for businesses and independent professionals. I build responsive sites that make it easy for visitors to understand what a business offers and get in touch.
 
 ### Tools I use
 
