@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-labelledby="title desc">
+<title id="title">Gustavo Santos</title><desc id="desc">Software developer. Java and Kotlin, APIs and web applications.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101925"/><stop offset="1" stop-color="#10101d"/></linearGradient><pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#abd0f0" stroke-opacity=".13"/></pattern><linearGradient id="line"><stop stop-color="#91e7cd"/><stop offset="1" stop-color="#8d98f3"/></linearGradient></defs>
+<rect x="1" y="1" width="1198" height="348" rx="22" fill="url(#bg)" stroke="#354255"/>
+<path d="M714 1h464q21 0 21 21v306q0 21-21 21H714z" fill="url(#grid)"/>
+<rect x="64" y="71" width="43" height="4" rx="2" fill="#92e9cb"/>
+<text x="64" y="114" fill="#a8e9d5" font-family="monospace" font-size="16" letter-spacing="3">SOFTWARE DEVELOPER</text>
+<text x="60" y="193" fill="#f4f7ff" font-family="'Segoe UI',Arial,sans-serif" font-weight="700" font-size="72">Gustavo Santos</text>
+<text x="65" y="242" fill="#bfccdf" font-family="'Segoe UI',Arial,sans-serif" font-size="24">Java / Kotlin · APIs · aplicações web</text>
+<text x="65" y="294" fill="#8094ac" font-family="monospace" font-size="15">GITHUB / FORSAKENHUG</text>
+<path d="M808 238h58l44-59h53l42-61h61m-156 61v64h74l39 36h59" fill="none" stroke="url(#line)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#121c2a" stroke="#96e4d1" stroke-width="3"><circle cx="808" cy="238" r="9"/><circle cx="910" cy="179" r="11"/><circle cx="1066" cy="118" r="9"/><circle cx="1082" cy="279" r="9"/></g>
+</svg>
