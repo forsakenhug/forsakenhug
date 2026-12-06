@@ -33,6 +33,18 @@ Coaches can prepare tomorrow’s meal plan without replacing the one students ar
 
 My web design project for businesses and independent professionals. I build responsive sites that make it easy for visitors to understand what a business offers and get in touch.
 
+<details>
+<summary><strong>See all 24 interactive demos</strong></summary>
+
+Rosty showcases 24 fictional businesses with working site demos, from product catalogs to property listings. Try the interactions yourself in the [live demo gallery](https://rosty.com.br/projetos).
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/rosty-interactive-showcase.jpg">
+  <img src="./assets/projects/rosty-interactive-showcase.gif" width="920" height="390" alt="Showreel of 24 live Rosty demo websites for fictional businesses, including an opened property listing and product options.">
+</picture>
+
+</details>
+
 ### Tools I use
 
 **Languages & web**
