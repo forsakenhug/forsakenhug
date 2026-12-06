@@ -1,6 +1,5 @@
 """Refresh the public-only statistics artwork from GitHub's REST API."""
 from collections import Counter
-from datetime import datetime, timezone
 from html import escape
 from pathlib import Path
 from urllib.parse import quote, urlencode
@@ -49,50 +48,64 @@ def svg(w, h, title, body):
             f'<rect x=".5" y=".5" width="{w-1}" height="{h-1}" rx="10" fill="url(#night)" stroke="#514A3D"/>'
             f'{body}</svg>\n')
 
-def front(name, part, title):
-    return text(22, 24, part, size=10, fill=GOLD) + text(22, 48, title, size=24, family=SERIF)
+def overview(metrics, languages, mobile):
+    w,h=(370,232) if mobile else (740,148)
+    title="Public GitHub activity: "+", ".join(f"{label} {value}" for label,value in metrics)
+    part_y,title_y,num_y,label_y=(25,53,92,108) if mobile else (25,51,100,120)
+    body=text(22,part_y,"F O R S A K E N   /   G I T H U B",size=8,fill=GOLD)
+    body+=text(22,title_y,"Public activity",size=28,family=SERIF)
+    steps=112 if len(metrics)>2 else 137
+    for i,(label,value) in enumerate(metrics):
+        x=22+i*steps
+        body+=text(x,num_y,f"{value:,}",size=32,family=SERIF)
+        body+=text(x,label_y,label,size=10,fill=BLUE)
+    if mobile:
+        body+='<path d="M22 128h326" stroke="#D8B779" opacity=".25"/>'
+        rx,ry,rw=22,151,326
+    else:
+        body+='<path d="M378 24v101" stroke="#D8B779" opacity=".25"/>'
+        rx,ry,rw=406,30,305
+    body+=text(rx,ry,"Code by language",size=20,family=SERIF)
+    total=sum(languages.values())
+    shown=languages.most_common(3)
+    remaining=total-sum(v for _,v in shown)
+    if remaining:
+        shown.append(("Other",remaining))
+    colors=["#D8B779","#80A3D6","#D28C7D","#9BB9AB"]
+    if shown:
+        x=rx
+        for i,(name,value) in enumerate(shown):
+            width=rw*value/total
+            title+=f", {name} {value/total:.1%}"
+            body+=f'<rect x="{x:.2f}" y="{ry+16}" width="{width:.2f}" height="5" fill="{colors[i]}"/>'
+            x+=width
+        for i,(name,value) in enumerate(shown):
+            x=rx+(i%2)*151
+            y=ry+40+(i//2)*17
+            body+=f'<circle cx="{x+3}" cy="{y-3.2}" r="2.7" fill="{colors[i]}"/>'
+            body+=text(x+10,y,f"{name}  {value/total:.1%}",size=10,fill=IVORY)
+    else:
+        body+=text(rx,ry+29,"No language data yet",size=10,fill=BLUE)
+    body+=text(rx,ry+(69 if mobile else 99),"Share of code bytes in public projects",size=9,fill=BLUE)
+    sx,sy=(293,33) if mobile else (344,37)
+    body+=f'<path d="M{sx-28} {sy+22}q15 -26 36 -27" stroke="#D8B779" stroke-opacity=".23" fill="none"/>'
+    body+=jewel(sx-4,sy,.6)+jewel(sx+5,sy-7,.3)+jewel(sx-21,sy+13,.3)
+    return svg(w,h,title,body)
 
 def render():
     repos = public_repositories()
-    by_name = {r["name"]: r for r in repos}
     languages = Counter()
     for r in repos:
         if r["name"] != LOGIN:
             languages.update(get(f"/repos/{LOGIN}/{quote(r['name'], safe='')}/languages"))
-    issues = get("/search/issues", q=f"author:{LOGIN} is:issue is:public", per_page=1)
     prs = get("/search/issues", q=f"author:{LOGIN} is:pr is:public", per_page=1)
-    if any(r.get("incomplete_results") for r in (issues, prs)):
+    if prs.get("incomplete_results"):
         raise RuntimeError("GitHub search was incomplete; keeping the previous snapshot")
-    metrics = [("Public repositories",len(repos)),("Stars received",sum(r["stargazers_count"] for r in repos)),
-               ("Public pull requests",prs["total_count"]),("Public issues opened",issues["total_count"])]
-    count = front(LOGIN,"GITHUB  /  PUBLIC ACTIVITY","GitHub at a glance")
-    count += jewel(343,30,.8) + jewel(320,24,.36) + jewel(331,45,.33)
-    for i, (name,val) in enumerate(metrics):
-        y=79+i*23
-        count += text(22,y,name,fill=BLUE) + text(347,y,f"{val:,}",size=15,align="end")
-    count += text(22,183,"Public records only  ·  "+datetime.now(timezone.utc).date().isoformat(),size=10,fill=GOLD)
-    langs = front(LOGIN,"GITHUB  /  LANGUAGE SHARE","What the code is written in")
-    choice = languages.most_common(4)
-    visual_colors = ["#D8B779","#7EA6DD","#D28C7D","#A9BDAB"]
-    total=sum(languages.values())
-    for i, (name,b) in enumerate(choice):
-        y=72+i*27
-        percent=b/total*100
-        langs += text(22,y,name,size=11) + text(347,y,f"{percent:.1f}%",size=11,align="end",fill=BLUE)
-        langs += f'<rect x="22" y="{y+5}" width="325" height="4" rx="2" fill="#2D415E"/><rect x="22" y="{y+5}" width="{325*percent/100:.2f}" height="4" rx="2" fill="{visual_colors[i]}"/>'
-    langs += text(22,183,"Bytes in public projects, not a skills ranking",size=10,fill=GOLD)
-    outputs={"stats.svg":svg(370,198,"Public GitHub statistics: "+", ".join(f"{k} {v}" for k,v in metrics),count),
-             "languages.svg":svg(370,198,"Top public languages: "+", ".join(f"{name} {b/total:.1%}" for name,b in choice),langs)}
-    for slug, filename, title, description in [
-        ("reaper-piano-humanizer","project-midi.svg","Piano Humanizer","Expressive MIDI phrasing for REAPER"),
-        ("itau-backend-challenge","project-itau.svg","Itaú Backend Challenge","REST API with a rolling 60-second window"),
-    ]:
-        r=by_name[slug]
-        label=escape(r.get("language") or "Source")
-        body=text(21,32,title,size=21,family=SERIF)+text(21,53,description,size=12,fill=BLUE)
-        body+=jewel(27,73,.47)+text(41,77,label,size=10,fill=GOLD)
-        body+=text(348,77,f"{r['stargazers_count']} stars  ·  {r['forks_count']} forks",size=10,align="end",fill=BLUE)
-        outputs[filename]=svg(370,91,title,body)
+    metrics=[("Public repositories",len(repos)),("Public pull requests",prs["total_count"])]
+    stars=sum(r["stargazers_count"] for r in repos)
+    if stars:
+        metrics.append(("Stars received",stars))
+    outputs={"overview.svg":overview(metrics,languages,False),"overview-mobile.svg":overview(metrics,languages,True)}
     ASSETS.mkdir(parents=True,exist_ok=True)
     for name,data in outputs.items():
         (ASSETS/name).write_text(data,encoding="utf-8",newline="\n")

@@ -7,18 +7,13 @@ I build web apps, backend APIs, and small tools for Windows. I like making every
 
 ### Selected work
 
-**[Almir Diniz](https://almirdiniz.com.br/)** · Live coaching platform  
-I work across the public site, member area, and admin dashboard. I built meal-plan scheduling so staff can prepare a new plan without replacing the one a member is still following. Members can also download their plan as a PDF.
+**[Almir Diniz Consultoria](https://almirdiniz.com.br/)** · Online coaching platform
 
-**[Itaú Backend Challenge](https://github.com/forsakenhug/itau-backend-challenge)** · Java REST API  
-An independent implementation that records transactions and computes statistics over a rolling 60-second window. The tests cover the HTTP endpoints and exactly what happens at the cutoff.
+I work across the public site, member area, and admin dashboard. I built meal-plan scheduling so staff can prepare a new plan without replacing the one a member is still following.
 
-[![Java CI status for the Itaú project](https://github.com/forsakenhug/itau-backend-challenge/actions/workflows/java.yml/badge.svg?branch=master)](https://github.com/forsakenhug/itau-backend-challenge/actions/workflows/java.yml)
+**[Rosty](https://rosty.com.br/)** · Web design project
 
-**[Piano Humanizer for REAPER](https://github.com/forsakenhug/reaper-piano-humanizer)** · Lua ReaScript
-
-Shapes timing, dynamics, and articulation in programmed piano parts. Includes a before/after MIDI demo and guides in English and Portuguese.
-
+My project for building modern, responsive websites for businesses and independent professionals.
 
 ### Tools I use
 
@@ -45,10 +40,10 @@ Shapes timing, dynamics, and articulation in programmed piano parts. Includes a 
 
 ### GitHub activity
 
-<img src="./assets/activity/languages.svg" width="370" height="198" alt="Top languages by bytes in public projects"> <img src="./assets/activity/stats.svg" width="370" height="198" alt="Public repository, star, pull request, and issue counts">
-
-[<img src="./assets/activity/project-midi.svg" width="370" height="91" alt="Piano Humanizer for REAPER repository">](https://github.com/forsakenhug/reaper-piano-humanizer) [<img src="./assets/activity/project-itau.svg" width="370" height="91" alt="Itaú Backend Challenge repository">](https://github.com/forsakenhug/itau-backend-challenge)
-
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/activity/overview-mobile.svg">
+  <img src="./assets/activity/overview.svg" width="740" height="148" alt="Public GitHub activity and the languages used in my public projects.">
+</picture>
 
 ### Beyond the code
 
