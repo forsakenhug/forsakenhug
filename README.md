@@ -1,4 +1,4 @@
-![Gustavo Santos, software developer. An eclipse over a topographic landscape.](./assets/portfolio-eclipse.svg)
+![Gustavo Santos, software developer. I build things because I’m curious. A traveler and a rose on asteroid B-612.](./assets/portfolio-b612.svg)
 
 I build **backend APIs and web applications**. I like making the paths people use every day easier to navigate, test, and maintain.
 
