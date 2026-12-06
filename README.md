@@ -17,7 +17,10 @@ An independent implementation that records transactions and computes statistics 
 
 ### Tools I use
 
-**Languages & web** · Java, Kotlin, JavaScript, Python, HTML, CSS  
+**Languages & web**
+
+<img src="./assets/languages/java.svg" alt="Java" width="67" height="28"> <img src="./assets/languages/kotlin.svg" alt="Kotlin" width="76" height="28"> <img src="./assets/languages/javascript.svg" alt="JavaScript" width="105" height="28"> <img src="./assets/languages/python.svg" alt="Python" width="82" height="28"> <img src="./assets/languages/html5.svg" alt="HTML" width="73" height="28"> <img src="./assets/languages/css3.svg" alt="CSS" width="63" height="28">
+
 **Databases** · PostgreSQL, MySQL, MariaDB, MongoDB, Cloudflare D1  
 **Backend & infrastructure** · Spring Boot, Cloudflare Pages, Nginx  
 **Build & automation** · Git, Maven, GitHub Actions, Bash, PowerShell
