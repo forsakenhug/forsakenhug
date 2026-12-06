@@ -36,11 +36,11 @@ My web design project for businesses and independent professionals. I build resp
 <details>
 <summary><strong>See all 24 interactive demos</strong></summary>
 
-Rosty showcases 24 fictional businesses with working site demos, from product catalogs to property listings. Try the interactions yourself in the [live demo gallery](https://rosty.com.br/projetos).
+Scroll through 24 working demo sites built for fictional businesses, from product catalogs to property listings. Try the interactions yourself in the [live demo gallery](https://rosty.com.br/projetos).
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/rosty-interactive-showcase.jpg">
-  <img src="./assets/projects/rosty-interactive-showcase.gif" width="920" height="390" alt="Showreel of 24 live Rosty demo websites for fictional businesses, including an opened property listing and product options.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/rosty-gallery-scroll-still.jpg">
+  <img src="./assets/projects/rosty-gallery-scroll.webp" width="840" alt="A continuous scroll through a gallery of 24 live Rosty demo websites for fictional businesses.">
 </picture>
 
 </details>
