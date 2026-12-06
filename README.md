@@ -15,6 +15,11 @@ An independent implementation that records transactions and computes statistics 
 
 [![Java CI status for the Itaú project](https://github.com/forsakenhug/itau-backend-challenge/actions/workflows/java.yml/badge.svg?branch=master)](https://github.com/forsakenhug/itau-backend-challenge/actions/workflows/java.yml)
 
+**[Piano Humanizer for REAPER](https://github.com/forsakenhug/reaper-piano-humanizer)** · Lua ReaScript
+
+Shapes timing, dynamics, and articulation in programmed piano parts. Includes a before/after MIDI demo and guides in English and Portuguese.
+
+
 ### Tools I use
 
 **Languages & web**
@@ -38,8 +43,20 @@ An independent implementation that records transactions and computes statistics 
 
 <img src="./assets/languages/c.svg" alt="C" width="52" height="28"> <img src="./assets/languages/cplusplus.svg" alt="C++" width="63" height="28"> <img src="./assets/languages/go.svg" alt="Go" width="57" height="28"> <img src="./assets/languages/rust.svg" alt="Rust" width="65" height="28"> <img src="./assets/languages/lua.svg" alt="Lua" width="61" height="28"> <img src="./assets/languages/php.svg" alt="PHP" width="64" height="28"> <img src="./assets/languages/ruby.svg" alt="Ruby" width="69" height="28"> <img src="./assets/languages/swift.svg" alt="Swift" width="69" height="28">
 
+### GitHub activity
+
+<img src="./assets/activity/languages.svg" width="370" height="198" alt="Top languages by bytes in public projects"> <img src="./assets/activity/stats.svg" width="370" height="198" alt="Public repository, star, pull request, and issue counts">
+
+[<img src="./assets/activity/project-midi.svg" width="370" height="91" alt="Piano Humanizer for REAPER repository">](https://github.com/forsakenhug/reaper-piano-humanizer) [<img src="./assets/activity/project-itau.svg" width="370" height="91" alt="Itaú Backend Challenge repository">](https://github.com/forsakenhug/itau-backend-challenge)
+
+
 ### Beyond the code
 
 I play guitar and piano and build MIDI tools to experiment with timing and dynamics. A perfectly quantized piano roll rarely sounds like a performance.
 
 [Browse public repositories](https://github.com/forsakenhug?tab=repositories) · [See contribution activity](https://github.com/forsakenhug#contribution-graph)
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/activity/night-run.png">
+  <img src="./assets/activity/night-run.gif" width="740" height="156" alt="A pixel dinosaur jumps over a cactus under a starry sky.">
+</picture>

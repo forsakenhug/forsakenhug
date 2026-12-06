@@ -1,0 +1,24 @@
+name: Refresh public profile stats
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 10 * * 1'
+permissions:
+  contents: write
+concurrency:
+  group: refresh-profile-stats
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Render cards
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/refresh_profile_stats.py
+      - name: Publish changed cards
+        run: |
+          git add assets/activity/*.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'chore: refresh public profile stats'
+          git push
