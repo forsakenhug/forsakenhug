@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/b612-literary.jpg">
-  <img alt="Gustavo Santos, software developer. Somewhere between logic and wonder. The Little Prince and a fox watch the stars beside a rose." src="./assets/b612-literary.gif" width="974" height="307">
+  <img alt="Gustavo Santos, software developer. Somewhere between logic and wonder. The Little Prince and a fox watch the stars beside a rose." src="./assets/b612-literary.gif" width="974">
 </picture>
 
 I build web apps, backend APIs, and small tools for Windows. I like making everyday workflows easier to use, test, and maintain.
