@@ -5,13 +5,13 @@
 
 I build web apps, backend APIs, and small tools for Windows. I like making everyday workflows easier to use, test, and maintain.
 
-### Selected work
+## Selected work
 
-**[Almir Diniz Consultoria](https://almirdiniz.com.br/)** · Online coaching platform
+### [Almir Diniz Consultoria](https://almirdiniz.com.br/)
 
-I work across the public site, member area, and admin dashboard. I built meal-plan scheduling so staff can prepare a new plan without replacing the one a member is still following.
+An online coaching platform with a public site, member area, and admin dashboard. I built meal-plan scheduling so staff can prepare a new plan without replacing the one a member is still following.
 
-**[Rosty](https://rosty.com.br/)** · Web design project
+### [Rosty](https://rosty.com.br/)
 
 My project for building modern, responsive websites for businesses and independent professionals.
 
