@@ -3,20 +3,14 @@
   <img alt="Gustavo Santos, software developer. Somewhere between logic and wonder. The Little Prince and a fox watch the stars beside a rose." src="./assets/b612-literary.gif" width="974" height="307">
 </picture>
 
-I build **backend APIs and web applications**. I like making the paths people use every day easier to navigate, test, and maintain.
+I build APIs and web apps. My favorite part is making the messy workflows behind them simpler.
 
-## Selected work
+### Selected work
 
-### Almir Diniz · Live web platform
+**[Almir Diniz ↗](https://almirdiniz.com.br/)** · Live coaching platform  
+Built the meal plan workflow: staff can schedule a new plan without interrupting the current one, and members can download it as a PDF.  
+*JavaScript · Cloudflare Pages · D1*
 
-I work on a coaching platform with a public site, a member area, and an admin dashboard. One feature I built lets staff schedule a new meal plan without replacing the current one early. Members can also download their plan as a PDF.
-
-**JavaScript · Cloudflare Pages · D1**  
-[Visit the live site](https://almirdiniz.com.br/)
-
-### Itaú Backend Challenge · Public API
-
-An independent Java implementation of the challenge. The API accepts transactions and calculates statistics over a rolling 60-second window. Tests cover the exact cutoff and exercise the HTTP endpoints.
-
-**Java 21 · Spring Boot · Maven · GitHub Actions**  
-[Explore the source and run it locally](https://github.com/forsakenhug/itau-backend-challenge)
+**[Itaú Backend Challenge ↗](https://github.com/forsakenhug/itau-backend-challenge)** · Open-source REST API  
+Accepts transactions and reports statistics for the last 60 seconds. Tests cover the HTTP endpoints and what happens right at the cutoff.  
+*Java 21 · Spring Boot · Maven · GitHub Actions*
