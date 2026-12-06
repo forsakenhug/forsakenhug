@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/portfolio-b612-still.svg">
-  <img alt="Gustavo Santos, software developer. I write code to see what is possible. The Little Prince and his rose on asteroid B-612." src="./assets/portfolio-b612-motion.gif" width="1280" height="440">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/portfolio-b612-editorial.svg">
+  <img alt="Gustavo Santos, software developer. I write code to see what is possible. The Little Prince and his rose on asteroid B-612." src="./assets/portfolio-b612-editorial.gif" width="1200" height="270">
 </picture>
 
 I build **backend APIs and web applications**. I like making the paths people use every day easier to navigate, test, and maintain.
