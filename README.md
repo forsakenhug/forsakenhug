@@ -1,17 +1,22 @@
-# Gustavo Santos
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/b612-literary.jpg">
+  <img alt="Gustavo Santos, software developer. Somewhere between logic and wonder. The Little Prince and a fox watch the stars beside a rose." src="./assets/b612-literary.gif" width="974" height="307">
+</picture>
 
-**Software developer · Java/Kotlin, web applications and automation**
+I build **backend APIs and web applications**. I like making the paths people use every day easier to navigate, test, and maintain.
 
-Construo APIs e aplicações web, do backend ao deploy. Gosto de trabalhar nos detalhes que deixam um produto melhor de usar: fluxos claros, validação de dados e correções que não voltam na próxima versão.
+## Selected work
 
-## Projetos em destaque
+### Almir Diniz · Live web platform
 
-| Projeto | O que você encontra |
-| --- | --- |
-| **[Almir Diniz](https://almirdiniz.com.br/)** · Site em produção | Plataforma de consultoria com site público, área do aluno e painel de gestão. Trabalho na evolução dos fluxos, no desempenho e na manutenção da aplicação. |
-| **[Itaú Backend Challenge](https://github.com/forsakenhug/itau-backend-challenge)** · Código público | Implementação independente de uma API de transações em **Java 21 e Spring Boot**, com validação de entrada e agregação em uma janela de 60 segundos. |
+I work on a coaching platform with a public site, a member area, and an admin dashboard. One feature I built lets staff schedule a new meal plan without replacing the current one early. Members can also download their plan as a PDF.
 
-## English
+**JavaScript · Cloudflare Pages · D1**  
+[Visit the live site](https://almirdiniz.com.br/)
 
-I build backend APIs and web applications, with an interest in performance, reliable workflows and making software easier to use. Start with the projects above to see a live application and a runnable Java API.
+### Itaú Backend Challenge · Public API
 
+An independent Java implementation of the challenge. The API accepts transactions and calculates statistics over a rolling 60-second window. Tests cover the exact cutoff and exercise the HTTP endpoints.
+
+**Java 21 · Spring Boot · Maven · GitHub Actions**  
+[Explore the source and run it locally](https://github.com/forsakenhug/itau-backend-challenge)
