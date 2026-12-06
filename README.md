@@ -5,15 +5,33 @@
 
 I build web apps, backend APIs, and small tools for Windows. I like making everyday workflows easier to use, test, and maintain.
 
-### Selected work
+## Selected work
 
-**[Almir Diniz](https://almirdiniz.com.br/)** · Live coaching platform  
-I work across the public site, member area, and admin dashboard. I built meal-plan scheduling so staff can prepare a new plan without replacing the one a member is still following. Members can also download their plan as a PDF.
+### [Almir Diniz Consultoria](https://almirdiniz.com.br/)
 
-**[Itaú Backend Challenge](https://github.com/forsakenhug/itau-backend-challenge)** · Java REST API  
-An independent implementation that records transactions and computes statistics over a rolling 60-second window. The tests cover the HTTP endpoints and exactly what happens at the cutoff.
+[<img src="./assets/projects/almir-feature.jpg" width="900" alt="Almir Diniz beside a preview of the student dashboard">](https://almirdiniz.com.br/)
 
-[![Java CI status for the Itaú project](https://github.com/forsakenhug/itau-backend-challenge/actions/workflows/java.yml/badge.svg?branch=master)](https://github.com/forsakenhug/itau-backend-challenge/actions/workflows/java.yml)
+An online coaching platform with a public site, a student dashboard, and an admin area. I built meal-plan scheduling so staff can prepare a new plan without replacing the one a student is still following.
+
+<details>
+<summary><strong>Case study: scheduling a meal plan</strong></summary>
+
+Coaches can prepare tomorrow’s meal plan without replacing the one students are using today. At the start of the next local day, the student diary shows the new plan and the previous version is archived.
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/almir-meal-plan-schedule.jpg">
+  <img src="./assets/projects/almir-meal-plan-schedule.gif" width="920" height="344" alt="Simulated admin schedules meal plan v2 for the next day. The student diary keeps v1 until midnight, then shows v2.">
+</picture>
+
+*Simulated interface with fictional data.*
+
+</details>
+
+### [Rosty](https://rosty.com.br/)
+
+[<img src="./assets/projects/rosty-feature.jpg" width="900" alt="Preview of the Rosty web design homepage">](https://rosty.com.br/)
+
+My web design project for businesses and independent professionals. I build responsive sites that make it easy for visitors to understand what a business offers and get in touch.
 
 ### Tools I use
 
@@ -38,8 +56,20 @@ An independent implementation that records transactions and computes statistics 
 
 <img src="./assets/languages/c.svg" alt="C" width="52" height="28"> <img src="./assets/languages/cplusplus.svg" alt="C++" width="63" height="28"> <img src="./assets/languages/go.svg" alt="Go" width="57" height="28"> <img src="./assets/languages/rust.svg" alt="Rust" width="65" height="28"> <img src="./assets/languages/lua.svg" alt="Lua" width="61" height="28"> <img src="./assets/languages/php.svg" alt="PHP" width="64" height="28"> <img src="./assets/languages/ruby.svg" alt="Ruby" width="69" height="28"> <img src="./assets/languages/swift.svg" alt="Swift" width="69" height="28">
 
+### GitHub activity
+
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/activity/overview-mobile.svg">
+  <img src="./assets/activity/overview.svg" width="740" height="148" alt="Public GitHub activity and the languages used in my public projects.">
+</picture>
+
 ### Beyond the code
 
 I play guitar and piano and build MIDI tools to experiment with timing and dynamics. A perfectly quantized piano roll rarely sounds like a performance.
 
 [Browse public repositories](https://github.com/forsakenhug?tab=repositories) · [See contribution activity](https://github.com/forsakenhug#contribution-graph)
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/activity/night-run.png">
+  <img src="./assets/activity/night-run.gif" width="740" height="156" alt="A pixel dinosaur jumps over a cactus under a starry sky.">
+</picture>
