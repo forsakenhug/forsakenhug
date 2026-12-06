@@ -13,6 +13,20 @@ I build web apps, backend APIs, and small tools for Windows. I like making every
 
 An online coaching platform with a public site, a student dashboard, and an admin area. I built meal-plan scheduling so staff can prepare a new plan without replacing the one a student is still following.
 
+<details>
+<summary><strong>Case study: scheduling a meal plan</strong></summary>
+
+Coaches can prepare tomorrow’s meal plan without replacing the one students are using today. At the start of the next local day, the student diary shows the new plan and the previous version is archived.
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/almir-meal-plan-schedule.jpg">
+  <img src="./assets/projects/almir-meal-plan-schedule.gif" width="920" height="344" alt="Simulated admin schedules meal plan v2 for the next day. The student diary keeps v1 until midnight, then shows v2.">
+</picture>
+
+*Simulated interface with fictional data.*
+
+</details>
+
 ### [Rosty](https://rosty.com.br/)
 
 [<img src="./assets/projects/rosty-feature.jpg" width="900" alt="Preview of the Rosty web design homepage">](https://rosty.com.br/)
