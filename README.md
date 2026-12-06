@@ -11,6 +11,6 @@ I build APIs and web apps. My favorite part is making the messy workflows behind
 Built the meal plan workflow: staff can schedule a new plan without interrupting the current one, and members can download it as a PDF.  
 *JavaScript · Cloudflare Pages · D1*
 
-**[Itaú Backend Challenge ↗](https://github.com/forsakenhug/itau-backend-challenge)** · Open-source REST API  
+**[Itaú Backend Challenge ↗](https://github.com/forsakenhug/itau-backend-challenge)** · Public REST API  
 Accepts transactions and reports statistics for the last 60 seconds. Tests cover the HTTP endpoints and what happens right at the cutoff.  
 *Java 21 · Spring Boot · Maven · GitHub Actions*
