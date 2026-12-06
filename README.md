@@ -1,26 +1,19 @@
-![Gustavo Santos · desenvolvedor de software](./assets/profile-banner.svg)
+![Gustavo Santos, software developer. An eclipse over a topographic landscape.](./assets/portfolio-eclipse.svg)
 
-# Do backend ao deploy
+I build **backend APIs and web applications**. I like making the paths people use every day easier to navigate, test, and maintain.
 
-Construo **APIs e aplicações web**. Gosto de pegar um fluxo que funciona e torná-lo mais fácil de usar, de testar e de manter.
+## Selected work
 
-## Trabalhos selecionados
+### Almir Diniz · Live web platform
 
-### 01 · Almir Diniz
-**Aplicação em produção** · JavaScript · Cloudflare
+I work on a coaching platform with a public site, a member area, and an admin dashboard. One feature I built lets staff schedule a new meal plan without replacing the current one early. Members can also download their plan as a PDF.
 
-Plataforma de consultoria com site público, área do aluno e painel administrativo. Um exemplo do trabalho no produto é a publicação de versões do plano alimentar: a versão atual continua no diário enquanto a próxima aguarda a data de início. O aluno também consegue baixar o plano em PDF.
+**JavaScript · Cloudflare Pages · D1**  
+[Visit the live site](https://almirdiniz.com.br/)
 
-[Visitar o site público](https://almirdiniz.com.br/)
+### Itaú Backend Challenge · Public API
 
-### 02 · Itaú Backend Challenge
-**Código público** · Java 21 · Spring Boot
+An independent Java implementation of the challenge. The API accepts transactions and calculates statistics over a rolling 60-second window. Tests cover the exact cutoff and exercise the HTTP endpoints.
 
-API de transações em memória que calcula estatísticas dos últimos 60 segundos. O repositório documenta os endpoints, o setup local e um exemplo que pode ser executado no terminal.
-
-[Ver código e instruções](https://github.com/forsakenhug/itau-backend-challenge)
-
-## English
-
-I build backend APIs and web applications, from implementation to deployment. The projects above show two sides of my work: maintaining a live product and writing a small, runnable Java API.
-
+**Java 21 · Spring Boot · Maven · GitHub Actions**  
+[Explore the source and run it locally](https://github.com/forsakenhug/itau-backend-challenge)
