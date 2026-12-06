@@ -19,7 +19,8 @@ An independent implementation that records transactions and computes statistics 
 
 **Languages & web**
 
-<img src="./assets/languages/java.svg" alt="Java" width="67" height="28"> <img src="./assets/languages/kotlin.svg" alt="Kotlin" width="76" height="28"> <img src="./assets/languages/javascript.svg" alt="JavaScript" width="105" height="28"> <img src="./assets/languages/python.svg" alt="Python" width="82" height="28"> <img src="./assets/languages/html5.svg" alt="HTML" width="73" height="28"> <img src="./assets/languages/css3.svg" alt="CSS" width="63" height="28">
+<img src="./assets/languages/java.svg" alt="Java" width="67" height="28"> <img src="./assets/languages/kotlin.svg" alt="Kotlin" width="76" height="28"> <img src="./assets/languages/javascript.svg" alt="JavaScript" width="105" height="28"> <img src="./assets/languages/typescript.svg" alt="TypeScript" width="102" height="28"> <img src="./assets/languages/python.svg" alt="Python" width="82" height="28"> <img src="./assets/languages/html5.svg" alt="HTML" width="73" height="28"> <img src="./assets/languages/css3.svg" alt="CSS" width="63" height="28">  
+<img src="./assets/languages/csharp.svg" alt="C#" width="54" height="28"> <img src="./assets/languages/luau.svg" alt="Luau" width="67" height="28"> <img src="./assets/languages/sql.svg" alt="SQL" width="59" height="28">
 
 **Databases & caching**
 
@@ -32,6 +33,10 @@ An independent implementation that records transactions and computes statistics 
 **Build & automation**
 
 <img src="./assets/toolkit/git.svg" alt="Git" width="56" height="28"> <img src="./assets/toolkit/maven.svg" alt="Maven" width="78" height="28"> <img src="./assets/toolkit/githubactions.svg" alt="GitHub Actions" width="129" height="28"> <img src="./assets/toolkit/bash.svg" alt="Bash" width="67" height="28"> <img src="./assets/toolkit/powershell.svg" alt="PowerShell" width="103" height="28">
+
+**More languages to explore**
+
+<img src="./assets/languages/c.svg" alt="C" width="52" height="28"> <img src="./assets/languages/cplusplus.svg" alt="C++" width="63" height="28"> <img src="./assets/languages/go.svg" alt="Go" width="57" height="28"> <img src="./assets/languages/rust.svg" alt="Rust" width="65" height="28"> <img src="./assets/languages/lua.svg" alt="Lua" width="61" height="28"> <img src="./assets/languages/php.svg" alt="PHP" width="64" height="28"> <img src="./assets/languages/ruby.svg" alt="Ruby" width="69" height="28"> <img src="./assets/languages/swift.svg" alt="Swift" width="69" height="28">
 
 ### Beyond the code
 
