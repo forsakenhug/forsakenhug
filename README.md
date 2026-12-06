@@ -1,17 +1,26 @@
-# Gustavo Santos
+![Gustavo Santos · desenvolvedor de software](./assets/profile-banner.svg)
 
-**Software developer · Java/Kotlin, web applications and automation**
+# Do backend ao deploy
 
-Construo APIs e aplicações web, do backend ao deploy. Gosto de trabalhar nos detalhes que deixam um produto melhor de usar: fluxos claros, validação de dados e correções que não voltam na próxima versão.
+Construo **APIs e aplicações web**. Gosto de pegar um fluxo que funciona e torná-lo mais fácil de usar, de testar e de manter.
 
-## Projetos em destaque
+## Trabalhos selecionados
 
-| Projeto | O que você encontra |
-| --- | --- |
-| **[Almir Diniz](https://almirdiniz.com.br/)** · Site em produção | Plataforma de consultoria com site público, área do aluno e painel de gestão. Trabalho na evolução dos fluxos, no desempenho e na manutenção da aplicação. |
-| **[Itaú Backend Challenge](https://github.com/forsakenhug/itau-backend-challenge)** · Código público | Implementação independente de uma API de transações em **Java 21 e Spring Boot**, com validação de entrada e agregação em uma janela de 60 segundos. |
+### 01 · Almir Diniz
+**Aplicação em produção** · JavaScript · Cloudflare
+
+Plataforma de consultoria com site público, área do aluno e painel administrativo. Um exemplo do trabalho no produto é a publicação de versões do plano alimentar: a versão atual continua no diário enquanto a próxima aguarda a data de início. O aluno também consegue baixar o plano em PDF.
+
+[Visitar o site público](https://almirdiniz.com.br/)
+
+### 02 · Itaú Backend Challenge
+**Código público** · Java 21 · Spring Boot
+
+API de transações em memória que calcula estatísticas dos últimos 60 segundos. O repositório documenta os endpoints, o setup local e um exemplo que pode ser executado no terminal.
+
+[Ver código e instruções](https://github.com/forsakenhug/itau-backend-challenge)
 
 ## English
 
-I build backend APIs and web applications, with an interest in performance, reliable workflows and making software easier to use. Start with the projects above to see a live application and a runnable Java API.
+I build backend APIs and web applications, from implementation to deployment. The projects above show two sides of my work: maintaining a live product and writing a small, runnable Java API.
 
