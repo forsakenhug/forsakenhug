@@ -45,6 +45,35 @@ Scroll through 24 working demo sites built for fictional businesses, from produc
 
 </details>
 
+## Repository directory
+
+### Backend challenges
+
+Independent portfolio implementations, not official services or competition submissions.
+
+- [Agendador Magalu](https://github.com/forsakenhug/agendador-magalu) — notification scheduling API with Python and PostgreSQL.
+- [Catálogo Anota AI](https://github.com/forsakenhug/catalogo-anota-ai) — marketplace catalog API and JSON snapshots with Node.js and Express.
+- [PicPay Simplificado](https://github.com/forsakenhug/picpay-simplificado) — demo wallet and fictional transfers with Python and SQLite.
+- [Rinha de Backend 2025](https://github.com/forsakenhug/rinha-payments-2025) — simulated payment routing with Python, SQLite, and Docker Compose.
+- [Rinha de Backend 2026](https://github.com/forsakenhug/rinha-backend-2026) — fraud-detection challenge implementation in Go.
+- [Itaú Backend Challenge](https://github.com/forsakenhug/itau-backend-challenge) — transaction API and rolling statistics with Java and Spring Boot.
+
+### Apps and creator tools
+
+- [MinuteTrace](https://github.com/forsakenhug/minutetrace) — local-first meeting notes with decisions linked to audio excerpts.
+- [Corre de Dois](https://github.com/forsakenhug/corre-de-dois-web) — web project.
+- [REAPER Piano Humanizer](https://github.com/forsakenhug/reaper-piano-humanizer) — MIDI timing, voicing, and sustain tools for musicians.
+
+### Developer tools
+
+- [Finishbench](https://github.com/forsakenhug/finishbench) — engineering skills for verifying changes and deliverables.
+- [Vault Index Coverage](https://github.com/forsakenhug/vault-index-coverage) — offline audit for missing note links in Obsidian exports.
+- [MkDocs RTD Heading Tree](https://github.com/forsakenhug/mkdocs-rtd-heading-tree) — a navigation override for the Read the Docs theme.
+
+### Upstream contributions
+
+[Browse pull requests to other projects](https://github.com/pulls?q=is%3Apr+author%3Aforsakenhug+-user%3Aforsakenhug) · [Browse all public repositories](https://github.com/forsakenhug?tab=repositories)
+
 ### Tools I use
 
 **Languages & web**
