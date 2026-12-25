@@ -47,6 +47,8 @@ Scroll through 24 working demo sites built for fictional businesses, from produc
 
 ## Repository directory
 
+Filter by topic: [Backend challenges](https://github.com/search?q=user%3Aforsakenhug+topic%3Abackend-challenge&type=repositories) · [Apps](https://github.com/search?q=user%3Aforsakenhug+topic%3Aportfolio-app&type=repositories) · [Music tools](https://github.com/search?q=user%3Aforsakenhug+topic%3Amusic-tools&type=repositories) · [Developer tools](https://github.com/search?q=user%3Aforsakenhug+topic%3Adeveloper-tools&type=repositories).
+
 ### Backend challenges
 
 Independent portfolio implementations, not official services or competition submissions.
@@ -61,7 +63,7 @@ Independent portfolio implementations, not official services or competition subm
 ### Apps and creator tools
 
 - [MinuteTrace](https://github.com/forsakenhug/minutetrace) — local-first meeting notes with decisions linked to audio excerpts.
-- [Corre de Dois](https://github.com/forsakenhug/corre-de-dois-web) — web project.
+- [Corre de Dois](https://github.com/forsakenhug/corre-de-dois-web) — shareable activity missions with routes and responses, no sign-in needed.
 - [REAPER Piano Humanizer](https://github.com/forsakenhug/reaper-piano-humanizer) — MIDI timing, voicing, and sustain tools for musicians.
 
 ### Developer tools
