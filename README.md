@@ -85,15 +85,15 @@ Independent portfolio implementations, not official services or competition subm
 
 **Databases & caching**
 
-<img src="./assets/toolkit/postgresql.svg" alt="PostgreSQL" width="108" height="28"> <img src="./assets/toolkit/redis.svg" alt="Redis" width="70" height="28"> <img src="./assets/toolkit/mysql.svg" alt="MySQL" width="82" height="28"> <img src="./assets/toolkit/mariadb.svg" alt="MariaDB" width="90" height="28"> <img src="./assets/toolkit/mongodb.svg" alt="MongoDB" width="101" height="28"> <img src="./assets/toolkit/d1.svg" alt="Cloudflare D1" width="116" height="28">
+<img src="./assets/toolkit/postgresql.png" alt="PostgreSQL" width="108" height="28"> <img src="./assets/toolkit/redis.svg" alt="Redis" width="70" height="28"> <img src="./assets/toolkit/mysql.svg" alt="MySQL" width="82" height="28"> <img src="./assets/toolkit/mariadb.svg" alt="MariaDB" width="90" height="28"> <img src="./assets/toolkit/mongodb.svg" alt="MongoDB" width="101" height="28"> <img src="./assets/toolkit/d1.svg" alt="Cloudflare D1" width="116" height="28">
 
 **Backend & infrastructure**
 
-<img src="./assets/toolkit/spring.svg" alt="Spring Boot" width="109" height="28"> <img src="./assets/toolkit/nodejs.svg" alt="Node.js" width="81" height="28"> <img src="./assets/toolkit/pages.svg" alt="Cloudflare Pages" width="138" height="28"> <img src="./assets/toolkit/nginx.svg" alt="Nginx" width="72" height="28">
+<img src="./assets/toolkit/spring.png" alt="Spring Boot" width="109" height="28"> <img src="./assets/toolkit/nodejs.svg" alt="Node.js" width="81" height="28"> <img src="./assets/toolkit/pages.svg" alt="Cloudflare Pages" width="138" height="28"> <img src="./assets/toolkit/nginx.svg" alt="Nginx" width="72" height="28">
 
 **Build & automation**
 
-<img src="./assets/toolkit/git.svg" alt="Git" width="56" height="28"> <img src="./assets/toolkit/maven.svg" alt="Maven" width="78" height="28"> <img src="./assets/toolkit/githubactions.svg" alt="GitHub Actions" width="129" height="28"> <img src="./assets/toolkit/bash.svg" alt="Bash" width="67" height="28"> <img src="./assets/toolkit/powershell.svg" alt="PowerShell" width="103" height="28">
+<img src="./assets/toolkit/git.svg" alt="Git" width="56" height="28"> <img src="./assets/toolkit/maven.svg" alt="Maven" width="78" height="28"> <img src="./assets/toolkit/githubactions.png" alt="GitHub Actions" width="129" height="28"> <img src="./assets/toolkit/bash.svg" alt="Bash" width="67" height="28"> <img src="./assets/toolkit/powershell.svg" alt="PowerShell" width="103" height="28">
 
 **More languages to explore**
 
